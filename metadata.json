@@ -1,0 +1,7 @@
+{
+  "name": "Remix: Nur Prayer Board",
+  "description": "A beautiful, location-based Islamic prayer times dashboard with real-time updates and Qibla direction.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
